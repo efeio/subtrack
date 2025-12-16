@@ -1,0 +1,144 @@
+/* Dashboard & Navigation */
+"dashboard.title" = "SubTrack";
+"dashboard.monthlyExpenses" = "每月支出";
+"dashboard.yearlyExpenses" = "年";
+"dashboard.subscriptions" = "您的订阅";
+"dashboard.noSubscriptions" = "还没有订阅";
+"dashboard.addFirst" = "添加您的第一个订阅开始使用";
+"dashboard.budgetThisMonth" = "本月预算";
+"dashboard.onTrack" = "正常";
+"dashboard.warning" = "警告";
+"dashboard.overBudget" = "预算超支";
+"dashboard.remaining" = "剩余";
+"dashboard.overBy" = "超出";
+
+/* Subscription Management */
+"subscription.add" = "添加订阅";
+"subscription.edit" = "编辑订阅";
+"subscription.new" = "新订阅";
+"subscription.name" = "名称";
+"subscription.subscriptionName" = "订阅名称";
+"subscription.price" = "价格";
+"subscription.billingCycle" = "计费周期";
+"subscription.startDate" = "开始日期";
+"subscription.firstBillingDate" = "首次计费日期";
+"subscription.category" = "类别";
+"subscription.icon" = "图标";
+"subscription.currency" = "货币";
+"subscription.monthlyCost" = "每月费用";
+"subscription.renewsIn" = "续订于";
+"subscription.days" = "天";
+"subscription.renewToday" = "今天续订";
+"subscription.monthly" = "每月";
+"subscription.yearly" = "每年";
+"subscription.details" = "详情";
+"subscription.billing" = "计费";
+"subscription.preview" = "预览";
+"subscription.maxPrice" = "最高价格为999,999";
+
+/* Categories */
+"category.entertainment" = "娱乐";
+"category.productivity" = "效率";
+"category.health" = "健康与健身";
+"category.education" = "教育";
+"category.news" = "新闻与杂志";
+"category.music" = "音乐";
+"category.video" = "视频流媒体";
+"category.gaming" = "游戏";
+"category.cloud" = "云存储";
+"category.shopping" = "购物";
+"category.utilities" = "公用事业";
+"category.transport" = "交通";
+"category.other" = "其他";
+
+/* Budget */
+"budget.setup" = "设置预算";
+"budget.set" = "设置预算";
+"budget.edit" = "编辑预算";
+"budget.monthlyLimit" = "每月限额";
+"budget.limitDescription" = "设置您订阅的每月最高支出限额";
+"budget.warningThreshold" = "警告阈值";
+"budget.warningAt" = "警告于";
+"budget.thresholdDescription" = "当支出达到此百分比时接收警告";
+"budget.statusColors" = "预算状态颜色";
+"budget.warningYellow" = "预算将在%d%%时变为黄色";
+"budget.warningRed" = "预算超支时将变为红色";
+"budget.onTrack" = "正常";
+"budget.warning" = "警告";
+"budget.overBudget" = "超出预算";
+"budget.save" = "保存预算";
+"budget.used" = "已使用";
+"budget.invalidAmount" = "请输入有效的预算金额";
+"budget.invalidAmountTitle" = "无效金额";
+"budget.ok" = "确定";
+"budget.safe" = "安全";
+"budget.exceeded" = "已超出";
+
+/* Settings */
+"settings.title" = "设置";
+"settings.preferences" = "偏好设置";
+"settings.currency" = "货币";
+"settings.currencyDescription" = "所有订阅价格将以您选择的货币显示";
+"settings.language" = "语言";
+"settings.languageDescription" = "应用界面语言。更改立即生效";
+"settings.about" = "关于";
+"settings.version" = "版本";
+"settings.build" = "构建";
+"settings.done" = "完成";
+"settings.dataManagement" = "数据管理";
+"settings.exportCSV" = "导出为CSV";
+"settings.exportDescription" = "将您的订阅数据导出为CSV文件以供分析使用";
+
+/* Notifications */
+"notification.renewal.title" = "订阅续订";
+"notification.renewal.body" = "您的%@订阅明天续订！";
+"notification.weeklySummary.title" = "本周付款";
+"notification.weeklySummary.none" = "本周没有计划付款！🎉";
+"notification.weeklySummary.body" = "%d个订阅续订 - 总计：%@";
+"notification.monthlyReport.title" = "每月订阅报告";
+"notification.monthlyReport.body" = "您已使用预算的%@/%@ (%d%%)";
+"notification.monthlyReport.nobudget" = "本月总支出：%@";
+"notification.budgetAlert.warning" = "⚠️ 预算警告";
+"notification.budgetAlert.warningBody" = "您已使用预算的%d%% (%@ / %@)";
+"notification.budgetAlert.exceeded" = "🚨 预算超支";
+"notification.budgetAlert.exceededBody" = "预算超支%@！(%@ / %@)";
+
+/* Analytics */
+"analytics.title" = "分析";
+"analytics.monthlyTotal" = "月度总计";
+"analytics.yearly" = "年度";
+"analytics.subs" = "订阅";
+"analytics.byCategory" = "按类别";
+"analytics.biggestExpenses" = "最大支出";
+"analytics.noData" = "还没有数据";
+"analytics.addSubscriptions" = "添加订阅以查看分析";
+
+/* Calendar */
+"calendar.title" = "付款日历";
+"calendar.today" = "今天";
+"calendar.tomorrow" = "明天";
+"calendar.thisWeek" = "本周";
+"calendar.thisMonth" = "本月";
+"calendar.noPayments" = "本月没有付款";
+"calendar.noUpcoming" = "没有即将到来的付款";
+"calendar.noUpcomingDesc" = "您在未来30天内没有需要续订的订阅";
+
+/* Common */
+"common.cancel" = "取消";
+"common.save" = "保存";
+"common.delete" = "删除";
+"common.edit" = "编辑";
+"common.add" = "添加";
+"common.close" = "关闭";
+"common.ok" = "确定";
+"common.done" = "完成";
+"common.update" = "更新";
+"common.monthly" = "每月";
+"common.yearly" = "每年";
+
+/* Errors */
+"error.generic" = "发生错误";
+"error.invalidInput" = "请检查您的输入";
+"error.saveFailed" = "保存失败";
+"subscription.renewTomorrow" = "明天续订";
+"subscription.renewInDays" = "%d天后续订";

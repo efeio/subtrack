@@ -1,0 +1,144 @@
+/* Dashboard & Navigation */
+"dashboard.title" = "SubTrack";
+"dashboard.monthlyExpenses" = "মাসিক ব্যয়";
+"dashboard.yearlyExpenses" = "বছর";
+"dashboard.subscriptions" = "আপনার সাবস্ক্রিপশন";
+"dashboard.noSubscriptions" = "এখনও কোনো সাবস্ক্রিপশন নেই";
+"dashboard.addFirst" = "শুরু করতে আপনার প্রথম সাবস্ক্রিপশন যোগ করুন";
+"dashboard.budgetThisMonth" = "এই মাসের বাজেট";
+"dashboard.onTrack" = "সঠিক পথে";
+"dashboard.warning" = "সতর্কতা";
+"dashboard.overBudget" = "বাজেট অতিক্রম";
+"dashboard.remaining" = "অবশিষ্ট";
+"dashboard.overBy" = "অতিক্রম";
+
+/* Subscription Management */
+"subscription.add" = "সাবস্ক্রিপশন যোগ করুন";
+"subscription.edit" = "সাবস্ক্রিপশন সম্পাদনা";
+"subscription.new" = "নতুন সাবস্ক্রিপশন";
+"subscription.name" = "নাম";
+"subscription.subscriptionName" = "সাবস্ক্রিপশনের নাম";
+"subscription.price" = "মূল্য";
+"subscription.billingCycle" = "বিলিং চক্র";
+"subscription.startDate" = "শুরুর তারিখ";
+"subscription.firstBillingDate" = "প্রথম বিলিং তারিখ";
+"subscription.category" = "বিভাগ";
+"subscription.icon" = "আইকন";
+"subscription.currency" = "মুদ্রা";
+"subscription.monthlyCost" = "মাসিক খরচ";
+"subscription.renewsIn" = "নবায়ন";
+"subscription.days" = "দিন";
+"subscription.renewToday" = "আজ নবায়ন";
+"subscription.monthly" = "মাসিক";
+"subscription.yearly" = "বার্ষিক";
+"subscription.details" = "বিস্তারিত";
+"subscription.billing" = "বিলিং";
+"subscription.preview" = "প্রাকদর্শন";
+"subscription.maxPrice" = "সর্বোচ্চ মূল্য ৯৯৯,৯৯৯";
+
+/* Categories */
+"category.entertainment" = "বিনোদন";
+"category.productivity" = "উৎপাদনশীলতা";
+"category.health" = "স্বাস্থ্য এবং ফিটনেস";
+"category.education" = "শিক্ষা";
+"category.news" = "সংবাদ এবং ম্যাগাজিন";
+"category.music" = "সঙ্গীত";
+"category.video" = "ভিডিও স্ট্রিমিং";
+"category.gaming" = "গেমিং";
+"category.cloud" = "ক্লাউড স্টোরেজ";
+"category.shopping" = "শপিং";
+"category.utilities" = "ইউটিলিটি";
+"category.transport" = "পরিবহন";
+"category.other" = "অন্যান্য";
+
+/* Budget */
+"budget.setup" = "বাজেট সেট করুন";
+"budget.set" = "বাজেট নির্ধারণ";
+"budget.edit" = "বাজেট সম্পাদনা";
+"budget.monthlyLimit" = "মাসিক সীমা";
+"budget.limitDescription" = "সাবস্ক্রিপশনের জন্য আপনার সর্বোচ্চ মাসিক খরচ সীমা নির্ধারণ করুন";
+"budget.warningThreshold" = "সতর্কতা থ্রেশহোল্ড";
+"budget.warningAt" = "সতর্কতা";
+"budget.thresholdDescription" = "ব্যয় এই শতাংশে পৌঁছালে সতর্কতা পান";
+"budget.statusColors" = "বাজেট স্থিতি রঙ";
+"budget.warningYellow" = "বাজেট %d%%-এ হলুদ হয়ে যাবে";
+"budget.warningRed" = "বাজেট অতিক্রম করলে লাল হয়ে যাবে";
+"budget.onTrack" = "সঠিক পথে";
+"budget.warning" = "সতর্কতা";
+"budget.overBudget" = "বাজেট অতিক্রান্ত";
+"budget.save" = "বাজেট সংরক্ষণ";
+"budget.used" = "ব্যবহৃত";
+"budget.invalidAmount" = "অনুগ্রহ করে একটি বৈধ বাজেট পরিমাণ লিখুন";
+"budget.invalidAmountTitle" = "অবৈধ পরিমাণ";
+"budget.ok" = "ঠিক আছে";
+"budget.safe" = "নিরাপদ";
+"budget.exceeded" = "অতিক্রম";
+
+/* Settings */
+"settings.title" = "সেটিংস";
+"settings.preferences" = "পছন্দসমূহ";
+"settings.currency" = "মুদ্রা";
+"settings.currencyDescription" = "সমস্ত সাবস্ক্রিপশন মূল্য আপনার নির্বাচিত মুদ্রায় প্রদর্শিত হবে";
+"settings.language" = "ভাষা";
+"settings.languageDescription" = "অ্যাপ ইন্টারফেস ভাষা। পরিবর্তন অবিলম্বে কার্যকর হয়";
+"settings.about" = "সম্পর্কে";
+"settings.version" = "সংস্করণ";
+"settings.build" = "বিল্ড";
+"settings.done" = "সম্পন্ন";
+"settings.dataManagement" = "ডেটা ম্যানেজমেন্ট";
+"settings.exportCSV" = "CSV হিসাবে রপ্তানি";
+"settings.exportDescription" = "বিশ্লেষণাত্মক ব্যবহারের জন্য আপনার সাবস্ক্রিপশন ডেটা CSV ফাইলে রপ্তানি করুন";
+
+/* Notifications */
+"notification.renewal.title" = "সাবস্ক্রিপশন নবায়ন";
+"notification.renewal.body" = "আপনার %@ সাবস্ক্রিপশন আগামীকাল নবায়ন হবে!";
+"notification.weeklySummary.title" = "এই সপ্তাহের পেমেন্ট";
+"notification.weeklySummary.none" = "এই সপ্তাহে কোনো পেমেন্ট নির্ধারিত নেই! 🎉";
+"notification.weeklySummary.body" = "%d সাবস্ক্রিপশন নবায়ন হচ্ছে - মোট: %@";
+"notification.monthlyReport.title" = "মাসিক সাবস্ক্রিপশন রিপোর্ট";
+"notification.monthlyReport.body" = "আপনি আপনার %@ বাজেটের %@ খরচ করেছেন (%d%%)";
+"notification.monthlyReport.nobudget" = "এই মাসে মোট খরচ: %@";
+"notification.budgetAlert.warning" = "⚠️ বাজেট সতর্কতা";
+"notification.budgetAlert.warningBody" = "আপনি আপনার বাজেটের %d%% ব্যবহার করেছেন (%@ / %@)";
+"notification.budgetAlert.exceeded" = "🚨 বাজেট অতিক্রম";
+"notification.budgetAlert.exceededBody" = "বাজেট %@ দ্বারা অতিক্রম! (%@ / %@)";
+
+/* Analytics */
+"analytics.title" = "বিশ্লেষণ";
+"analytics.monthlyTotal" = "মাসিক মোট";
+"analytics.yearly" = "বার্ষিক";
+"analytics.subs" = "সাবস্ক্রিপশন";
+"analytics.byCategory" = "বিভাগ অনুসারে";
+"analytics.biggestExpenses" = "সবচেয়ে বড় ব্যয়";
+"analytics.noData" = "এখনও কোনো ডেটা নেই";
+"analytics.addSubscriptions" = "বিশ্লেষণ দেখতে সাবস্ক্রিপশন যোগ করুন";
+
+/* Calendar */
+"calendar.title" = "পেমেন্ট ক্যালেন্ডার";
+"calendar.today" = "আজ";
+"calendar.tomorrow" = "আগামীকাল";
+"calendar.thisWeek" = "এই সপ্তাহ";
+"calendar.thisMonth" = "এই মাস";
+"calendar.noPayments" = "এই মাসে কোনো পেমেন্ট নেই";
+"calendar.noUpcoming" = "আসন্ন পেমেন্ট নেই";
+"calendar.noUpcomingDesc" = "পরবর্তী ৩০ দিনে আপনার কোনো সাবস্ক্রিপশন নবায়ন হচ্ছে না";
+
+/* Common */
+"common.cancel" = "বাতিল";
+"common.save" = "সংরক্ষণ";
+"common.delete" = "মুছুন";
+"common.edit" = "সম্পাদনা";
+"common.add" = "যোগ করুন";
+"common.close" = "বন্ধ";
+"common.ok" = "ঠিক আছে";
+"common.done" = "সম্পন্ন";
+"common.update" = "আপডেট";
+"common.monthly" = "মাসিক";
+"common.yearly" = "বার্ষিক";
+
+/* Errors */
+"error.generic" = "একটি ত্রুটি ঘটেছে";
+"error.invalidInput" = "অনুগ্রহ করে আপনার ইনপুট পরীক্ষা করুন";
+"error.saveFailed" = "সংরক্ষণ ব্যর্থ";
+"subscription.renewTomorrow" = "আগামীকাল নবায়ন হবে";
+"subscription.renewInDays" = "%d দিনের মধ্যে নবায়ন";

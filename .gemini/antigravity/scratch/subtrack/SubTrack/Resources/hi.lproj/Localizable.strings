@@ -1,0 +1,144 @@
+/* Dashboard & Navigation */
+"dashboard.title" = "SubTrack";
+"dashboard.monthlyExpenses" = "मासिक खर्च";
+"dashboard.yearlyExpenses" = "वर्ष";
+"dashboard.subscriptions" = "आपकी सदस्यताएं";
+"dashboard.noSubscriptions" = "अभी तक कोई सदस्यता नहीं";
+"dashboard.addFirst" = "शुरू करने के लिए अपनी पहली सदस्यता जोड़ें";
+"dashboard.budgetThisMonth" = "इस महीने का बजट";
+"dashboard.onTrack" = "ठीक चल रहा है";
+"dashboard.warning" = "चेतावनी";
+"dashboard.overBudget" = "बजट पार";
+"dashboard.remaining" = "बचा हुआ";
+"dashboard.overBy" = "की वजह से ज्यादा";
+
+/* Subscription Management */
+"subscription.add" = "सदस्यता जोड़ें";
+"subscription.edit" = "सदस्यता संपादित करें";
+"subscription.new" = "नई सदस्यता";
+"subscription.name" = "नाम";
+"subscription.subscriptionName" = "सदस्यता का नाम";
+"subscription.price" = "कीमत";
+"subscription.billingCycle" = "बिलिंग चक्र";
+"subscription.startDate" = "आरंभ तिथि";
+"subscription.firstBillingDate" = "पहली बिलिंग तिथि";
+"subscription.category" = "श्रेणी";
+"subscription.icon" = "आइकन";
+"subscription.currency" = "मुद्रा";
+"subscription.monthlyCost" = "मासिक लागत";
+"subscription.renewsIn" = "नवीनीकरण";
+"subscription.days" = "दिन";
+"subscription.renewToday" = "आज नवीनीकरण";
+"subscription.monthly" = "मासिक";
+"subscription.yearly" = "वार्षिक";
+"subscription.details" = "विवरण";
+"subscription.billing" = "बिलिंग";
+"subscription.preview" = "पूर्वावलोकन";
+"subscription.maxPrice" = "अधिकतम कीमत 999,999 है";
+
+/* Categories */
+"category.entertainment" = "मनोरंजन";
+"category.productivity" = "उत्पादकता";
+"category.health" = "स्वास्थ्य और फिटनेस";
+"category.education" = "शिक्षा";
+"category.news" = "समाचार और पत्रिकाएं";
+"category.music" = "संगीत";
+"category.video" = "वीडियो स्ट्रीमिंग";
+"category.gaming" = "गेमिंग";
+"category.cloud" = "क्लाउड स्टोरेज";
+"category.shopping" = "खरीदारी";
+"category.utilities" = "उपयोगिताएं";
+"category.transport" = "परिवहन";
+"category.other" = "अन्य";
+
+/* Budget */
+"budget.setup" = "बजट सेट करें";
+"budget.set" = "बजट निर्धारित करें";
+"budget.edit" = "बजट संपादित करें";
+"budget.monthlyLimit" = "मासिक सीमा";
+"budget.limitDescription" = "सदस्यता के लिए अपनी अधिकतम मासिक खर्च सीमा निर्धारित करें";
+"budget.warningThreshold" = "चेतावनी सीमा";
+"budget.warningAt" = "चेतावनी";
+"budget.thresholdDescription" = "जब खर्च इस प्रतिशत तक पहुंच जाए तो अलर्ट प्राप्त करें";
+"budget.statusColors" = "बजट स्थिति रंग";
+"budget.warningYellow" = "बजट %d%% पर पीला हो जाएगा";
+"budget.warningRed" = "बजट पार होने पर लाल हो जाएगा";
+"budget.onTrack" = "सही रास्ते पर";
+"budget.warning" = "चेतावनी";
+"budget.overBudget" = "बजट पार";
+"budget.save" = "बजट सहेजें";
+"budget.used" = "उपयोग किया गया";
+"budget.invalidAmount" = "कृपया एक वैध बजट राशि दर्ज करें";
+"budget.invalidAmountTitle" = "अमान्य राशि";
+"budget.ok" = "ठीक है";
+"budget.safe" = "सुरक्षित";
+"budget.exceeded" = "पार";
+
+/* Settings */
+"settings.title" = "सेटिंग्स";
+"settings.preferences" = "प्राथमिकताएं";
+"settings.currency" = "मुद्रा";
+"settings.currencyDescription" = "सभी सदस्यता कीमतें आपकी चयनित मुद्रा में प्रदर्शित होंगी";
+"settings.language" = "भाषा";
+"settings.languageDescription" = "ऐप इंटरफ़ेस भाषा। परिवर्तन तुरंत प्रभावी होते हैं";
+"settings.about" = "के बारे में";
+"settings.version" = "संस्करण";
+"settings.build" = "बिल्ड";
+"settings.done" = "हो गया";
+"settings.dataManagement" = "डेटा प्रबंधन";
+"settings.exportCSV" = "CSV के रूप में निर्यात करें";
+"settings.exportDescription" = "विश्लेषणात्मक उपयोग के लिए अपनी सदस्यता डेटा को CSV फ़ाइल में निर्यात करें";
+
+/* Notifications */
+"notification.renewal.title" = "सदस्यता नवीनीकरण";
+"notification.renewal.body" = "आपकी %@ सदस्यता कल नवीनीकृत होती है!";
+"notification.weeklySummary.title" = "इस सप्ताह के भुगतान";
+"notification.weeklySummary.none" = "इस सप्ताह कोई भुगतान निर्धारित नहीं! 🎉";
+"notification.weeklySummary.body" = "%d सदस्यता(एं) नवीनीकृत हो रही हैं - कुल: %@";
+"notification.monthlyReport.title" = "मासिक सदस्यता रिपोर्ट";
+"notification.monthlyReport.body" = "आपने अपने %@ बजट का %@ खर्च किया (%d%%)";
+"notification.monthlyReport.nobudget" = "इस महीने कुल खर्च: %@";
+"notification.budgetAlert.warning" = "⚠️ बजट चेतावनी";
+"notification.budgetAlert.warningBody" = "आपने अपने बजट का %d%% उपयोग किया है (%@ / %@)";
+"notification.budgetAlert.exceeded" = "🚨 बजट पार";
+"notification.budgetAlert.exceededBody" = "बजट %@ से अधिक! (%@ / %@)";
+
+/* Analytics */
+"analytics.title" = "विश्लेषण";
+"analytics.monthlyTotal" = "मासिक कुल";
+"analytics.yearly" = "वार्षिक";
+"analytics.subs" = "सदस्यताएं";
+"analytics.byCategory" = "श्रेणी के अनुसार";
+"analytics.biggestExpenses" = "सबसे बड़े खर्च";
+"analytics.noData" = "अभी तक कोई डेटा नहीं";
+"analytics.addSubscriptions" = "विश्लेषण देखने के लिए सदस्यताएं जोड़ें";
+
+/* Calendar */
+"calendar.title" = "भुगतान कैलेंडर";
+"calendar.today" = "आज";
+"calendar.tomorrow" = "कल";
+"calendar.thisWeek" = "इस सप्ताह";
+"calendar.thisMonth" = "इस महीने";
+"calendar.noPayments" = "इस महीने कोई भुगतान नहीं";
+"calendar.noUpcoming" = "कोई आगामी भुगतान नहीं";
+"calendar.noUpcomingDesc" = "अगले 30 दिनों में आपकी कोई सदस्यता नवीनीकृत नहीं हो रही है";
+
+/* Common */
+"common.cancel" = "रद्द करें";
+"common.save" = "सहेजें";
+"common.delete" = "हटाएं";
+"common.edit" = "संपादित करें";
+"common.add" = "जोड़ें";
+"common.close" = "बंद करें";
+"common.ok" = "ठीक है";
+"common.done" = "हो गया";
+"common.update" = "अपडेट करें";
+"common.monthly" = "मासिक";
+"common.yearly" = "वार्षिक";
+
+/* Errors */
+"error.generic" = "एक त्रुटि हुई";
+"error.invalidInput" = "कृपया अपना इनपुट जांचें";
+"error.saveFailed" = "सहेजना विफल रहा";
+"subscription.renewTomorrow" = "कल नवीनीकरण होगा";
+"subscription.renewInDays" = "%d दिनों में नवीनीकरण";

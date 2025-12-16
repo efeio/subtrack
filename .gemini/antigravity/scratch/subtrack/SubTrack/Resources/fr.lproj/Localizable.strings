@@ -1,0 +1,144 @@
+/* Dashboard & Navigation */
+"dashboard.title" = "SubTrack";
+"dashboard.monthlyExpenses" = "Dépenses Mensuelles";
+"dashboard.yearlyExpenses" = "an";
+"dashboard.subscriptions" = "Vos Abonnements";
+"dashboard.noSubscriptions" = "Pas encore d'abonnements";
+"dashboard.addFirst" = "Ajoutez votre premier abonnement pour commencer";
+"dashboard.budgetThisMonth" = "Budget Ce Mois";
+"dashboard.onTrack" = "Sur la Bonne Voie";
+"dashboard.warning" = "Avertissement";
+"dashboard.overBudget" = "Budget Dépassé";
+"dashboard.remaining" = "restant";
+"dashboard.overBy" = "Dépassé de";
+
+/* Subscription Management */
+"subscription.add" = "Ajouter un Abonnement";
+"subscription.edit" = "Modifier l'Abonnement";
+"subscription.new" = "Nouvel Abonnement";
+"subscription.name" = "Nom";
+"subscription.subscriptionName" = "Nom de l'Abonnement";
+"subscription.price" = "Prix";
+"subscription.billingCycle" = "Cycle de Facturation";
+"subscription.startDate" = "Date de Début";
+"subscription.firstBillingDate" = "Première Date de Facturation";
+"subscription.category" = "Catégorie";
+"subscription.icon" = "Icône";
+"subscription.currency" = "Devise";
+"subscription.monthlyCost" = "Coût Mensuel";
+"subscription.renewsIn" = "Renouvellement dans";
+"subscription.days" = "jours";
+"subscription.renewToday" = "Renouvellement aujourd'hui";
+"subscription.monthly" = "Mensuel";
+"subscription.yearly" = "Annuel";
+"subscription.details" = "Détails";
+"subscription.billing" = "Facturation";
+"subscription.preview" = "Aperçu";
+"subscription.maxPrice" = "Le prix maximum est de 999 999";
+
+/* Categories */
+"category.entertainment" = "Divertissement";
+"category.productivity" = "Productivité";
+"category.health" = "Santé et Fitness";
+"category.education" = "Éducation";
+"category.news" = "Actualités et Magazines";
+"category.music" = "Musique";
+"category.video" = "Streaming Vidéo";
+"category.gaming" = "Jeux";
+"category.cloud" = "Stockage Cloud";
+"category.shopping" = "Achats";
+"category.utilities" = "Services";
+"category.transport" = "Transport";
+"category.other" = "Autre";
+
+/* Budget */
+"budget.setup" = "Configurer le Budget";
+"budget.set" = "Définir le Budget";
+"budget.edit" = "Modifier le Budget";
+"budget.monthlyLimit" = "Limite Mensuelle";
+"budget.limitDescription" = "Définissez votre limite maximale de dépenses mensuelles pour les abonnements.";
+"budget.warningThreshold" = "Seuil d'Avertissement";
+"budget.warningAt" = "Avertissement à";
+"budget.thresholdDescription" = "Recevez des alertes lorsque les dépenses atteignent ce pourcentage";
+"budget.statusColors" = "Couleurs d'État du Budget";
+"budget.warningYellow" = "Le budget deviendra jaune à %d%%";
+"budget.warningRed" = "Le budget deviendra rouge lorsqu'il sera dépassé";
+"budget.onTrack" = "Sur la Bonne Voie";
+"budget.warning" = "Avertissement";
+"budget.overBudget" = "Budget Dépassé";
+"budget.save" = "Enregistrer le Budget";
+"budget.used" = "utilisé";
+"budget.invalidAmount" = "Veuillez entrer un montant de budget valide.";
+"budget.invalidAmountTitle" = "Montant Invalide";
+"budget.ok" = "OK";
+"budget.safe" = "Sûr";
+"budget.exceeded" = "Dépassé";
+
+/* Settings */
+"settings.title" = "Paramètres";
+"settings.preferences" = "Préférences";
+"settings.currency" = "Devise";
+"settings.currencyDescription" = "Tous les prix d'abonnement seront affichés dans votre devise sélectionnée.";
+"settings.language" = "Langue";
+"settings.languageDescription" = "Langue de l'interface de l'application. Les changements prennent effet immédiatement.";
+"settings.about" = "À Propos";
+"settings.version" = "Version";
+"settings.build" = "Build";
+"settings.done" = "Terminé";
+"settings.dataManagement" = "Gestion des Données";
+"settings.exportCSV" = "Exporter au Format CSV";
+"settings.exportDescription" = "Exportez vos données d'abonnement vers un fichier CSV pour une utilisation analytique.";
+
+/* Notifications */
+"notification.renewal.title" = "Renouvellement d'Abonnement";
+"notification.renewal.body" = "Votre abonnement %@ se renouvelle demain !";
+"notification.weeklySummary.title" = "Paiements de Cette Semaine";
+"notification.weeklySummary.none" = "Aucun paiement prévu cette semaine ! 🎉";
+"notification.weeklySummary.body" = "%d abonnement(s) en renouvellement - Total : %@";
+"notification.monthlyReport.title" = "Rapport Mensuel des Abonnements";
+"notification.monthlyReport.body" = "Vous avez dépensé %@ de votre budget de %@ (%d%%)";
+"notification.monthlyReport.nobudget" = "Total dépensé ce mois : %@";
+"notification.budgetAlert.warning" = "⚠️ Avertissement Budget";
+"notification.budgetAlert.warningBody" = "Vous avez utilisé %d%% de votre budget (%@ de %@)";
+"notification.budgetAlert.exceeded" = "🚨 Budget Dépassé";
+"notification.budgetAlert.exceededBody" = "Budget dépassé de %@ ! (%@ de %@)";
+
+/* Analytics */
+"analytics.title" = "Analytiques";
+"analytics.monthlyTotal" = "Total Mensuel";
+"analytics.yearly" = "Annuel";
+"analytics.subs" = "Abonnements";
+"analytics.byCategory" = "Par Catégorie";
+"analytics.biggestExpenses" = "Plus Grosses Dépenses";
+"analytics.noData" = "Pas encore de données";
+"analytics.addSubscriptions" = "Ajoutez des abonnements pour voir les analytiques";
+
+/* Calendar */
+"calendar.title" = "Calendrier de Paiement";
+"calendar.today" = "Aujourd'hui";
+"calendar.tomorrow" = "Demain";
+"calendar.thisWeek" = "Cette Semaine";
+"calendar.thisMonth" = "Ce Mois";
+"calendar.noPayments" = "Aucun paiement ce mois";
+"calendar.noUpcoming" = "Aucun Paiement à Venir";
+"calendar.noUpcomingDesc" = "Vous n'avez aucun abonnement qui se renouvelle dans les 30 prochains jours.";
+
+/* Common */
+"common.cancel" = "Annuler";
+"common.save" = "Enregistrer";
+"common.delete" = "Supprimer";
+"common.edit" = "Modifier";
+"common.add" = "Ajouter";
+"common.close" = "Fermer";
+"common.ok" = "OK";
+"common.done" = "Terminé";
+"common.update" = "Mettre à Jour";
+"common.monthly" = "Mensuel";
+"common.yearly" = "Annuel";
+
+/* Errors */
+"error.generic" = "Une erreur s'est produite";
+"error.invalidInput" = "Veuillez vérifier votre saisie";
+"error.saveFailed" = "Échec de l'enregistrement";
+"subscription.renewTomorrow" = "Se renouvelle demain";
+"subscription.renewInDays" = "Se renouvelle dans %d jours";

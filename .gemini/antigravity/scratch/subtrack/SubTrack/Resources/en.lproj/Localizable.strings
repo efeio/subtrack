@@ -1,0 +1,145 @@
+/* Dashboard & Navigation */
+"dashboard.title" = "SubTrack";
+"dashboard.monthlyExpenses" = "Monthly Expenses";
+"dashboard.yearlyExpenses" = "year";
+"dashboard.subscriptions" = "Your Subscriptions";
+"dashboard.noSubscriptions" = "No subscriptions yet";
+"dashboard.addFirst" = "Add your first subscription to get started";
+"dashboard.budgetThisMonth" = "Budget This Month";
+"dashboard.onTrack" = "On Track";
+"dashboard.warning" = "Warning";
+"dashboard.overBudget" = "Over Budget";
+"dashboard.remaining" = "remaining";
+"dashboard.overBy" = "Over by";
+
+/* Subscription Management */
+"subscription.add" = "Add Subscription";
+"subscription.edit" = "Edit Subscription";
+"subscription.new" = "New Subscription";
+"subscription.name" = "Name";
+"subscription.subscriptionName" = "Subscription Name";
+"subscription.price" = "Price";
+"subscription.billingCycle" = "Billing Cycle";
+"subscription.startDate" = "Start Date";
+"subscription.firstBillingDate" = "First Billing Date";
+"subscription.category" = "Category";
+"subscription.icon" = "Icon";
+"subscription.currency" = "Currency";
+"subscription.monthlyCost" = "Monthly Cost";
+"subscription.renewsIn" = "Renews in";
+"subscription.days" = "days";
+"subscription.renewToday" = "Renews today";
+"subscription.renewTomorrow" = "Renews tomorrow";
+"subscription.renewInDays" = "Renews in %d days";
+"subscription.monthly" = "Monthly";
+"subscription.yearly" = "Yearly";
+"subscription.details" = "Details";
+"subscription.billing" = "Billing";
+"subscription.preview" = "Preview";
+"subscription.maxPrice" = "Maximum price is 999,999";
+
+/* Categories */
+"category.entertainment" = "Entertainment";
+"category.productivity" = "Productivity";
+"category.health" = "Health & Fitness";
+"category.education" = "Education";
+"category.news" = "News & Magazines";
+"category.music" = "Music";
+"category.video" = "Video Streaming";
+"category.gaming" = "Gaming";
+"category.cloud" = "Cloud Storage";
+"category.shopping" = "Shopping";
+"category.utilities" = "Utilities";
+"category.transport" = "Transport";
+"category.other" = "Other";
+
+/* Budget */
+"budget.setup" = "Set Budget";
+"budget.set" = "Set Budget";
+"budget.edit" = "Edit Budget";
+"budget.monthlyLimit" = "Monthly Limit";
+"budget.limitDescription" = "Set your maximum monthly spending limit for subscriptions.";
+"budget.warningThreshold" = "Warning Threshold";
+"budget.warningAt" = "Warning at";
+"budget.thresholdDescription" = "Receive alerts when spending reaches this percentage";
+"budget.statusColors" = "Budget Status Colors";
+"budget.warningYellow" = "Budget will turn yellow at %d%%";
+"budget.warningRed" = "Budget will turn red when exceeded";
+"budget.onTrack" = "On Track";
+"budget.warning" = "Warning";
+"budget.overBudget" = "Over Budget";
+"budget.save" = "Save Budget";
+"budget.used" = "used";
+"budget.invalidAmount" = "Please enter a valid budget amount.";
+"budget.invalidAmountTitle" = "Invalid Amount";
+"budget.ok" = "OK";
+"budget.safe" = "Safe";
+"budget.exceeded" = "Exceeded";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.preferences" = "Preferences";
+"settings.currency" = "Currency";
+"settings.currencyDescription" = "All subscription prices will be displayed in your selected currency.";
+"settings.language" = "Language";
+"settings.languageDescription" = "App interface language. Changes take effect immediately.";
+"settings.about" = "About";
+"settings.version" = "Version";
+"settings.build" = "Build";
+"settings.privacyPolicy" = "Privacy Policy";
+"settings.done" = "Done";
+"settings.dataManagement" = "Data Management";
+"settings.exportCSV" = "Export as CSV";
+"settings.exportDescription" = "Export your subscription data to a CSV file for analytical use.";
+
+/* Notifications */
+"notification.renewal.title" = "Subscription Renewal";
+"notification.renewal.body" = "Your %@ subscription renews tomorrow!";
+"notification.weeklySummary.title" = "This Week's Payments";
+"notification.weeklySummary.none" = "No payments scheduled this week! 🎉";
+"notification.weeklySummary.body" = "%d subscription(s) renewing - Total: %@";
+"notification.monthlyReport.title" = "Monthly Subscription Report";
+"notification.monthlyReport.body" = "You spent %@ of your %@ budget (%d%%)";
+"notification.monthlyReport.nobudget" = "Total spent this month: %@";
+"notification.budgetAlert.warning" = "⚠️ Budget Warning";
+"notification.budgetAlert.warningBody" = "You've used %d%% of your budget (%@ of %@)";
+"notification.budgetAlert.exceeded" = "🚨 Budget Exceeded";
+"notification.budgetAlert.exceededBody" = "Budget exceeded by %@! (%@ of %@)";
+
+/* Analytics */
+"analytics.title" = "Analytics";
+"analytics.monthlyTotal" = "Monthly Total";
+"analytics.yearly" = "Yearly";
+"analytics.subs" = "Subs";
+"analytics.byCategory" = "By Category";
+"analytics.biggestExpenses" = "Biggest Expenses";
+"analytics.noData" = "No data yet";
+"analytics.addSubscriptions" = "Add subscriptions to see analytics";
+
+/* Calendar */
+"calendar.title" = "Payment Calendar";
+"calendar.today" = "Today";
+"calendar.tomorrow" = "Tomorrow";
+"calendar.thisWeek" = "This Week";
+"calendar.thisMonth" = "This Month";
+"calendar.noPayments" = "No payments this month";
+"calendar.noUpcoming" = "No Upcoming Payments";
+"calendar.noUpcomingDesc" = "You don't have any subscriptions renewing in the next 30 days.";
+
+/* Common */
+"common.cancel" = "Cancel";
+"common.save" = "Save";
+"common.delete" = "Delete";
+"common.edit" = "Edit";
+"common.add" = "Add";
+"common.close" = "Close";
+"common.ok" = "OK";
+"common.done" = "Done";
+"common.update" = "Update";
+"common.monthly" = "Monthly";
+"common.yearly" = "Yearly";
+
+/* Errors */
+"error.generic" = "An error occurred";
+"error.invalidInput" = "Please check your input";
+"error.saveFailed" = "Failed to save";

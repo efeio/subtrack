@@ -1,0 +1,145 @@
+/* Dashboard & Navigation */
+"dashboard.title" = "SubTrack";
+"dashboard.monthlyExpenses" = "Aylık Harcamalar";
+"dashboard.yearlyExpenses" = "yıl";
+"dashboard.subscriptions" = "Abonelikleriniz";
+"dashboard.noSubscriptions" = "Henüz abonelik yok";
+"dashboard.addFirst" = "Başlamak için ilk aboneliğinizi ekleyin";
+"dashboard.budgetThisMonth" = "Bu Ayki Bütçe";
+"dashboard.onTrack" = "Yolunda";
+"dashboard.warning" = "Uyarı";
+"dashboard.overBudget" = "Bütçe Aşıldı";
+"dashboard.remaining" = "kalan";
+"dashboard.overBy" = "Aşım";
+
+/* Subscription Management */
+"subscription.add" = "Abonelik Ekle";
+"subscription.edit" = "Abonelik Düzenle";
+"subscription.new" = "Yeni Abonelik";
+"subscription.name" = "İsim";
+"subscription.subscriptionName" = "Abonelik Adı";
+"subscription.price" = "Fiyat";
+"subscription.billingCycle" = "Ödeme Döngüsü";
+"subscription.startDate" = "Başlangıç Tarihi";
+"subscription.firstBillingDate" = "İlk Fatura Tarihi";
+"subscription.category" = "Kategori";
+"subscription.icon" = "İkon";
+"subscription.currency" = "Para Birimi";
+"subscription.monthlyCost" = "Aylık Maliyet";
+"subscription.renewsIn" = "Yenileme";
+"subscription.days" = "gün";
+"subscription.renewToday" = "Bugün yenileniyor";
+"subscription.renewTomorrow" = "Yarın yenileniyor";
+"subscription.renewInDays" = "%d gün içinde yenileniyor";
+"subscription.monthly" = "Aylık";
+"subscription.yearly" = "Yıllık";
+"subscription.details" = "Detaylar";
+"subscription.billing" = "Fatura";
+"subscription.preview" = "Önizleme";
+"subscription.maxPrice" = "Maksimum fiyat 999.999'dur";
+
+/* Categories */
+"category.entertainment" = "Eğlence";
+"category.productivity" = "Verimlilik";
+"category.health" = "Sağlık ve Fitness";
+"category.education" = "Eğitim";
+"category.news" = "Haberler ve Dergiler";
+"category.music" = "Müzik";
+"category.video" = "Video Yayını";
+"category.gaming" = "Oyun";
+"category.cloud" = "Bulut Depolama";
+"category.shopping" = "Alışveriş";
+"category.utilities" = "Faturalar";
+"category.transport" = "Ulaşım";
+"category.other" = "Diğer";
+
+/* Budget */
+"budget.setup" = "Bütçe Ayarla";
+"budget.set" = "Bütçe Belirle";
+"budget.edit" = "Bütçe Düzenle";
+"budget.monthlyLimit" = "Aylık Limit";
+"budget.limitDescription" = "Abonelikler için maksimum aylık harcama limitinizi belirleyin.";
+"budget.warningThreshold" = "Uyarı Eşiği";
+"budget.warningAt" = "Uyarı seviyesi";
+"budget.thresholdDescription" = "Harcama bu yüzdeye ulaştığında uyarı alın";
+"budget.statusColors" = "Bütçe Durum Renkleri";
+"budget.warningYellow" = "Bütçe %d%%'de sarıya döner";
+"budget.warningRed" = "Bütçe aşıldığında kırmızıya döner";
+"budget.onTrack" = "Yolunda";
+"budget.warning" = "Uyarı";
+"budget.overBudget" = "Bütçe Aşıldı";
+"budget.save" = "Bütçeyi Kaydet";
+"budget.used" = "kullanılan";
+"budget.invalidAmount" = "Lütfen geçerli bir bütçe miktarı girin.";
+"budget.invalidAmountTitle" = "Geçersiz Miktar";
+"budget.ok" = "Tamam";
+"budget.safe" = "Güvenli";
+"budget.exceeded" = "Aşıldı";
+
+/* Settings */
+"settings.title" = "Ayarlar";
+"settings.preferences" = "Tercihler";
+"settings.currency" = "Para Birimi";
+"settings.currencyDescription" = "Tüm abonelik fiyatları seçtiğiniz para biriminde gösterilecektir.";
+"settings.language" = "Dil";
+"settings.languageDescription" = "Uygulama arayüz dili. Değişiklikler hemen etkili olur.";
+"settings.about" = "Hakkında";
+"settings.version" = "Sürüm";
+"settings.build" = "Yapı";
+"settings.privacyPolicy" = "Gizlilik Politikası";
+"settings.done" = "Tamam";
+"settings.dataManagement" = "Veri Yönetimi";
+"settings.exportCSV" = "CSV Olarak Dışa Aktar";
+"settings.exportDescription" = "Analitik kullanım için abonelik verilerinizi bir CSV dosyasına aktarın.";
+
+/* Notifications */
+"notification.renewal.title" = "Abonelik Yenileme";
+"notification.renewal.body" = "%@ aboneliğiniz yarın yenileniyor!";
+"notification.weeklySummary.title" = "Bu Haftanın Ödemeleri";
+"notification.weeklySummary.none" = "Bu hafta planlanmış ödeme yok! 🎉";
+"notification.weeklySummary.body" = "%d abonelik yenileniyor - Toplam: %@";
+"notification.monthlyReport.title" = "Aylık Abonelik Raporu";
+"notification.monthlyReport.body" = "%@ bütçenizden %@ harcadınız (%d%%)";
+"notification.monthlyReport.nobudget" = "Bu ay toplam harcama: %@";
+"notification.budgetAlert.warning" = "⚠️ Bütçe Uyarısı";
+"notification.budgetAlert.warningBody" = "Bütçenizin %d%%'ini kullandınız (%@ / %@)";
+"notification.budgetAlert.exceeded" = "🚨 Bütçe Aşıldı";
+"notification.budgetAlert.exceededBody" = "Bütçe %@ aşıldı! (%@ / %@)";
+
+/* Analytics */
+"analytics.title" = "Analitikler";
+"analytics.monthlyTotal" = "Aylık Toplam";
+"analytics.yearly" = "Yıllık";
+"analytics.subs" = "Abone";
+"analytics.byCategory" = "Kategoriye Göre";
+"analytics.biggestExpenses" = "En Büyük Harcamalar";
+"analytics.noData" = "Henüz veri yok";
+"analytics.addSubscriptions" = "Analitikleri görmek için abonelik ekleyin";
+
+/* Calendar */
+"calendar.title" = "Ödeme Takvimi";
+"calendar.today" = "Bugün";
+"calendar.tomorrow" = "Yarın";
+"calendar.thisWeek" = "Bu Hafta";
+"calendar.thisMonth" = "Bu Ay";
+"calendar.noPayments" = "Bu ay ödeme yok";
+"calendar.noUpcoming" = "Yaklaşan Ödeme Yok";
+"calendar.noUpcomingDesc" = "Önümüzdeki 30 gün içinde yenilenen aboneliğiniz yok.";
+
+/* Common */
+"common.cancel" = "İptal";
+"common.save" = "Kaydet";
+"common.delete" = "Sil";
+"common.edit" = "Düzenle";
+"common.add" = "Ekle";
+"common.close" = "Kapat";
+"common.ok" = "Tamam";
+"common.done" = "Tamam";
+"common.update" = "Güncelle";
+"common.monthly" = "Aylık";
+"common.yearly" = "Yıllık";
+
+/* Errors */
+"error.generic" = "Bir hata oluştu";
+"error.invalidInput" = "Lütfen girdinizi kontrol edin";
+"error.saveFailed" = "Kaydetme başarısız";

@@ -1,0 +1,144 @@
+/* Dashboard & Navigation */
+"dashboard.title" = "SubTrack";
+"dashboard.monthlyExpenses" = "النفقات الشهرية";
+"dashboard.yearlyExpenses" = "سنة";
+"dashboard.subscriptions" = "اشتراكاتك";
+"dashboard.noSubscriptions" = "لا توجد اشتراكات بعد";
+"dashboard.addFirst" = "أضف اشتراكك الأول للبدء";
+"dashboard.budgetThisMonth" = "ميزانية هذا الشهر";
+"dashboard.onTrack" = "على المسار الصحيح";
+"dashboard.warning" = "تحذير";
+"dashboard.overBudget" = "تجاوزت الميزانية";
+"dashboard.remaining" = "متبقي";
+"dashboard.overBy" = "تجاوز بمقدار";
+
+/* Subscription Management */
+"subscription.add" = "إضافة اشتراك";
+"subscription.edit" = "تعديل الاشتراك";
+"subscription.new" = "اشتراك جديد";
+"subscription.name" = "الاسم";
+"subscription.subscriptionName" = "اسم الاشتراك";
+"subscription.price" = "السعر";
+"subscription.billingCycle" = "دورة الفوترة";
+"subscription.startDate" = "تاريخ البدء";
+"subscription.firstBillingDate" = "تاريخ الفوترة الأول";
+"subscription.category" = "الفئة";
+"subscription.icon" = "الأيقونة";
+"subscription.currency" = "العملة";
+"subscription.monthlyCost" = "التكلفة الشهرية";
+"subscription.renewsIn" = "يتجدد في";
+"subscription.days" = "أيام";
+"subscription.renewToday" = "يتجدد اليوم";
+"subscription.monthly" = "شهري";
+"subscription.yearly" = "سنوي";
+"subscription.details" = "التفاصيل";
+"subscription.billing" = "الفوترة";
+"subscription.preview" = "معاينة";
+"subscription.maxPrice" = "الحد الأقصى للسعر هو 999,999";
+
+/* Categories */
+"category.entertainment" = "الترفيه";
+"category.productivity" = "الإنتاجية";
+"category.health" = "الصحة واللياقة";
+"category.education" = "التعليم";
+"category.news" = "الأخبار والمجلات";
+"category.music" = "الموسيقى";
+"category.video" = "بث الفيديو";
+"category.gaming" = "الألعاب";
+"category.cloud" = "التخزين السحابي";
+"category.shopping" = "التسوق";
+"category.utilities" = "المرافق";
+"category.transport" = "النقل";
+"category.other" = "أخرى";
+
+/* Budget */
+"budget.setup" = "إعداد الميزانية";
+"budget.set" = "تحديد الميزانية";
+"budget.edit" = "تعديل الميزانية";
+"budget.monthlyLimit" = "الحد الشهري";
+"budget.limitDescription" = "حدد الحد الأقصى للإنفاق الشهري على الاشتراكات";
+"budget.warningThreshold" = "عتبة التحذير";
+"budget.warningAt" = "تحذير عند";
+"budget.thresholdDescription" = "تلقي تنبيهات عندما يصل الإنفاق إلى هذه النسبة";
+"budget.statusColors" = "ألوان حالة الميزانية";
+"budget.warningYellow" = "ستتحول الميزانية إلى اللون الأصفر عند %d%%";
+"budget.warningRed" = "ستتحول الميزانية إلى اللون الأحمر عند تجاوزها";
+"budget.onTrack" = "على المسار الصحيح";
+"budget.warning" = "تحذير";
+"budget.overBudget" = "تجاوز الميزانية";
+"budget.save" = "حفظ الميزانية";
+"budget.used" = "مستخدم";
+"budget.invalidAmount" = "الرجاء إدخال مبلغ ميزانية صالح";
+"budget.invalidAmountTitle" = "مبلغ غير صالح";
+"budget.ok" = "موافق";
+"budget.safe" = "آمن";
+"budget.exceeded" = "تم التجاوز";
+
+/* Settings */
+"settings.title" = "الإعدادات";
+"settings.preferences" = "التفضيلات";
+"settings.currency" = "العملة";
+"settings.currencyDescription" = "سيتم عرض جميع أسعار الاشتراكات بالعملة المحددة";
+"settings.language" = "اللغة";
+"settings.languageDescription" = "لغة واجهة التطبيق. تسري التغييرات فوراً";
+"settings.about" = "حول";
+"settings.version" = "الإصدار";
+"settings.build" = "البناء";
+"settings.done" = "تم";
+"settings.dataManagement" = "إدارة البيانات";
+"settings.exportCSV" = "تصدير كـ CSV";
+"settings.exportDescription" = "قم بتصدير بيانات اشتراكك إلى ملف CSV للاستخدام التحليلي";
+
+/* Notifications */
+"notification.renewal.title" = "تجديد الاشتراك";
+"notification.renewal.body" = "سيتم تجديد اشتراكك في %@ غداً!";
+"notification.weeklySummary.title" = "مدفوعات هذا الأسبوع";
+"notification.weeklySummary.none" = "لا توجد مدفوعات مجدولة هذا الأسبوع! 🎉";
+"notification.weeklySummary.body" = "%d اشتراك(ات) يتم تجديدها - المجموع: %@";
+"notification.monthlyReport.title" = "تقرير الاشتراك الشهري";
+"notification.monthlyReport.body" = "لقد أنفقت %@ من ميزانيتك البالغة %@ (%d%%)";
+"notification.monthlyReport.nobudget" = "إجمالي الإنفاق هذا الشهر: %@";
+"notification.budgetAlert.warning" = "⚠️ تحذير الميزانية";
+"notification.budgetAlert.warningBody" = "لقد استخدمت %d%% من ميزانيتك (%@ من %@)";
+"notification.budgetAlert.exceeded" = "🚨 تم تجاوز الميزانية";
+"notification.budgetAlert.exceededBody" = "تم تجاوز الميزانية بمقدار %@! (%@ من %@)";
+
+/* Analytics */
+"analytics.title" = "التحليلات";
+"analytics.monthlyTotal" = "الإجمالي الشهري";
+"analytics.yearly" = "سنوي";
+"analytics.subs" = "الاشتراكات";
+"analytics.byCategory" = "حسب الفئة";
+"analytics.biggestExpenses" = "أكبر النفقات";
+"analytics.noData" = "لا توجد بيانات بعد";
+"analytics.addSubscriptions" = "أضف اشتراكات لمشاهدة التحليلات";
+
+/* Calendar */
+"calendar.title" = "تقويم الدفع";
+"calendar.today" = "اليوم";
+"calendar.tomorrow" = "غداً";
+"calendar.thisWeek" = "هذا الأسبوع";
+"calendar.thisMonth" = "هذا الشهر";
+"calendar.noPayments" = "لا توجد مدفوعات هذا الشهر";
+"calendar.noUpcoming" = "لا توجد مدفوعات قادمة";
+"calendar.noUpcomingDesc" = "ليس لديك أي اشتراكات تتجدد في الـ 30 يوماً القادمة";
+
+/* Common */
+"common.cancel" = "إلغاء";
+"common.save" = "حفظ";
+"common.delete" = "حذف";
+"common.edit" = "تعديل";
+"common.add" = "إضافة";
+"common.close" = "إغلاق";
+"common.ok" = "موافق";
+"common.done" = "تم";
+"common.update" = "تحديث";
+"common.monthly" = "شهري";
+"common.yearly" = "سنوي";
+
+/* Errors */
+"error.generic" = "حدث خطأ";
+"error.invalidInput" = "يرجى التحقق من إدخالك";
+"error.saveFailed" = "فشل الحفظ";
+"subscription.renewTomorrow" = "يتجدد غداً";
+"subscription.renewInDays" = "يتجدد خلال %d أيام";
